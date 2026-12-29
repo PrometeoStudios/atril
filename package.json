@@ -1,0 +1,28 @@
+{
+  "name": "atril",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview --port 4179"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "abcjs": "^6.7.3",
+    "fflate": "^0.8.4",
+    "heic2any": "^0.0.4",
+    "idb": "^8.0.4",
+    "mammoth": "^1.13.1",
+    "opensheetmusicdisplay": "^3.0.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "vite": "^8.4.6"
+  },
+  "private": true
+}

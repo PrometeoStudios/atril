@@ -1,0 +1,3 @@
+import { chromium } from 'playwright'; import fs from 'node:fs';
+const b = await chromium.launch({ channel: 'chrome' }), p = await b.newPage({ viewport: { width: 1500, height: 900 } }), L = process.argv.slice(3);
+await p.setContent('<body style="margin:6px;display:flex;flex-wrap:wrap;gap:6px;background:#888;font:12px sans-serif">' + L.map(n => `<div>${n}<br><img style="height:${L.length > 6 ? 420 : 860}px;max-width:740px;object-fit:contain" src="data:image/png;base64,${fs.readFileSync('tests/shots/' + n + '.png').toString('base64')}"></div>`).join('')); await p.screenshot({ path: process.argv[2] }); await b.close();
